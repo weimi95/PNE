@@ -1,0 +1,17 @@
+{
+  "addonId": "XboxMetadata_7a663fbb-99b9-4291-a5e1-3ce7f2442b59",
+  "name": "Xbox Metadata",
+  "author": "darklinkpower",
+  "upstream": {
+    "repo": "darklinkpower/PlayniteExtensionsCollection",
+    "tag": "2026.12.03_a9425d91",
+    "commit": "a9dab36d994eed2b61fe903cb1ea32aa06657dbf",
+    "path": "source/Metadata/XboxMetadata/Localization/zh_CN.xaml"
+  },
+  "pne": {
+    "status": "reviewed",
+    "baseVersion": "1.5",
+    "lastSynced": "2026-12-23",
+    "note": "上游 zh_CN 全量缺失（11/11 为英文），本条目为完整新增译文"
+  }
+}
