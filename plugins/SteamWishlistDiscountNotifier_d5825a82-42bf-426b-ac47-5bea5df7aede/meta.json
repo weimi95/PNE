@@ -1,0 +1,17 @@
+{
+  "addonId": "SteamWishlistDiscountNotifier_d5825a82-42bf-426b-ac47-5bea5df7aede",
+  "name": "Steam Wishlist Discount Notifier",
+  "author": "darklinkpower",
+  "upstream": {
+    "repo": "darklinkpower/PlayniteExtensionsCollection",
+    "tag": "2026.12.03_a9425d91",
+    "commit": "a9dab36d994eed2b61fe903cb1ea32aa06657dbf",
+    "path": "source/Generic/SteamWishlistDiscountNotifier/Localization/zh_CN.xaml"
+  },
+  "pne": {
+    "status": "reviewed",
+    "baseVersion": "1.42",
+    "lastSynced": "2026-12-23",
+    "note": "补齐 23 条未翻译条目，修正「在网络打开」「日期已添加」「总体评论」等误译"
+  }
+}
