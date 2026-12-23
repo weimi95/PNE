@@ -59,6 +59,16 @@ plugins/<addonId>/Localization/zh_CN.xaml  ← 人工校订，术语取自 gloss
 - 若上游作者不希望被收录，提 Issue 即可移除。
 - 使用覆盖方式修改文件，Playnite 或插件更新后可能被还原，属预期行为。
 
+## 已收录插件
+
+| 插件 | AddonId | 上游基准 | 状态 | 说明 |
+| --- | --- | --- | --- | --- |
+| Steam Search | `SteamSearch_78c7912a` | 2026.12.03_a9425d91 / v1.12 | reviewed | 上游 15 个 key 中 3 个未翻译，已补齐；统一「在网页中打开」 |
+| Steam Wishlist Discount Notifier | `SteamWishlistDiscountNotifier_d5825a82` | 2026.12.03_a9425d91 / v1.42 | reviewed | 上游 64 个 key 中 23 个未翻译，已补齐；修正「在网络打开」「日期已添加」「总体评论」等误译 |
+| Xbox Metadata | `XboxMetadata_7a663fbb` | 2026.12.03_a9425d91 / v1.5 | reviewed | 上游 zh_CN 全部为英文（11/11），本条目为完整译文 |
+
+状态含义：`seed` 原样收录基线，`reviewed` 已按术语表校订，`stale` 上游已更新待同步。
+
 ## 术语表优先
 
 任何译名冲突以 `glossary/zh_CN-terms.csv` 为准。新增术语请先改术语表，再改语言文件，避免各插件各自为政。
