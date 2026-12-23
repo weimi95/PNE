@@ -1,0 +1,42 @@
+name: sync-upstream
+
+on:
+  schedule:
+    - cron: '0 1 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  diff:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Fetch upstream language files
+        shell: pwsh
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: ./tools/fetch-upstream.ps1
+
+      - name: Build diff report
+        id: diff
+        shell: pwsh
+        run: |
+          $out = ./tools/diff-report.ps1 -Format markdown
+          $out | Out-File -FilePath diff.md -Encoding utf8
+          Get-Content diff.md
+
+      - name: Open issue when upstream changed
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          $body = Get-Content diff.md -Raw
+          $hasChange = $body -match '\|\s*[1-9]\d*\s*\|'
+          if (-not $hasChange) { Write-Host 'no upstream change'; exit 0 }
+          $md = "自动化比对发现上游语言文件变动，请人工确认后更新 plugins/ 与 meta.json 的 tag/commit 锚点。`n`n$body"
+          $md | Out-File issue.md -Encoding utf8
+          gh issue create --title ("upstream sync " + (Get-Date -Format 'yyyy-MM-dd')) --body-file issue.md
