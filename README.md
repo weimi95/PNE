@@ -1,14 +1,3 @@
----
-AIGC:
-    Label: "1"
-    ContentProducer: 001191440300708461136T1XGW3
-    ProduceID: 0a96b3fcfaa1493f55a00ab1fabcd9a9_f1fbb62cff7b11f1b7a2525400f8a581
-    ReservedCode1: zivJjvUMrH//HsptTo+tXYYhleFFDfwHOD+hwCu3atEP9FTb5G9l01U0NTKTdhgZdvZ8GCquUdXDXKwJELviLhkf8mOT22Mokv+iXSR4ylruXdx4pDWz0k+IZsgCpXhHmLWXtD1oh2cxVjTBHjhquBsH9e/IV8Bcpc8UIvINedwOu5OKzuukriOiyHE=
-    ContentPropagator: 001191440300708461136T1XGW3
-    PropagateID: 0a96b3fcfaa1493f55a00ab1fabcd9a9_f1fbb62cff7b11f1b7a2525400f8a581
-    ReservedCode2: zivJjvUMrH//HsptTo+tXYYhleFFDfwHOD+hwCu3atEP9FTb5G9l01U0NTKTdhgZdvZ8GCquUdXDXKwJELviLhkf8mOT22Mokv+iXSR4ylruXdx4pDWz0k+IZsgCpXhHmLWXtD1oh2cxVjTBHjhquBsH9e/IV8Bcpc8UIvINedwOu5OKzuukriOiyHE=
----
-
 # PNE — Playnite 汉化成品包
 
 本仓收录**我们实际汉化并使用过的 Playnite 主题与插件完整安装包**，下载即可安装，不做二次开发、不附带语言文件层。
